@@ -1,0 +1,21 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "tunombre.random_tab",
+    "name": "Random Object Tab",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Pestaña del editor con objetos aleatorios.",
+    "dependencies": { "alphalaneous.editortab_api": ">=3.0.4" },
+    "settings": {
+        "object-count": {
+            "type": "int",
+            "name": "Cantidad de objetos",
+            "description": "Cuántos objetos aleatorios muestra la pestaña.",
+            "default": 24,
+            "min": 1,
+            "max": 200,
+            "control": { "slider": true, "input": true, "arrows": true }
+        }
+    }
+}
